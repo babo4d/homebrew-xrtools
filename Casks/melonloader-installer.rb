@@ -1,6 +1,6 @@
 cask "melonloader-installer" do
-  version "4.4.0"
-  sha256 "0ffccc635d03d16278c3b0f677031dfa62f3f04b37831ca8e87decd481ab9f7c"
+  version "4.4.1"
+  sha256 "307d63d44b4900e616bdc138f0cb82a759023e6ae40a1111b1faefe41fdb566c"
 
   url "https://github.com/LavaGang/MelonLoader.Installer/releases/download/#{version}/MelonLoader.Installer.MacOS.dmg"
   name "MelonLoader Installer"
