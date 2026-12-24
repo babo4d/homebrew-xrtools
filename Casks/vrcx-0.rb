@@ -1,9 +1,9 @@
 cask "vrcx-0" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "2.35.0"
-  sha256 arm:   "f9ce8bda9022ff2186a771f54857ea15200cc2efd1d3f340cbdc840a6c7fade3",
-         intel: "488c05f631ba7a0d2362f257efcac8b7b75ee5dbd9fff2048f3f44566ac7286a"
+  version "2.38.0"
+  sha256 arm:   "3bd2a6e61e2af640b61e76ce1b5aceaa31cf96b5cc1c07d4f7b3bca2a2d4e1c7",
+         intel: "0e17c7ef289f5c3dac72271f3375a49a38e7ec1f76c114a2a95855cd53bd349e"
 
   url "https://github.com/Map1en/VRCX-0/releases/download/v#{version}/VRCX-0_#{version}_macos_#{arch}.dmg"
   name "VRCX-0"
