@@ -1,6 +1,6 @@
 cask "azahar" do
-  version "2127.0"
-  sha256 "f7fa2fc51201539baeeea2465b9e3fa38cf33a8261bc6bf6da6b0da52086a57c"
+  version "2127.1.1"
+  sha256 "a23434a62f920db9616c3b88c1ab61d00a1dfd12743491215fc2152b93310aa0"
 
   url "https://github.com/azahar-emu/azahar/releases/download/#{version}/azahar-macos-universal-#{version}.zip"
   name "Azahar"
