@@ -1,6 +1,6 @@
 cask "godot-version-manager" do
-  version "1.18"
-  sha256 "f7d8870b2cc5b71dd0a1becd065e9ce2161c0011c307b0fb91c972d31ed1d19d"
+  version "1.18.1"
+  sha256 "ec87145d8256888e30554c308a937e396ec8d97671d1c08d36c99b1687f25909"
 
   url "https://github.com/noidexe/godot-version-manager/releases/download/v#{version}/Godot.Version.Manager.v#{version}-osx.zip"
   name "Godot Version Manager"
