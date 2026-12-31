@@ -1,6 +1,6 @@
 cask "blender-launcher" do
-  version "2.8.3"
-  sha256 "19dbb59dcb6a6478acecbb9fee9944a01d60a722c8d982fc0acae55503fa988f"
+  version "2.9.0"
+  sha256 "20098634fb525646a36554ae064d5fec3bb01f7d8ba24dc5787cb9089ce38c9e"
 
   url "https://github.com/Victor-IX/Blender-Launcher-V2/releases/download/v#{version}/Blender_Launcher_v#{version}_macos_arm64.zip"
   name "Blender Launcher"
