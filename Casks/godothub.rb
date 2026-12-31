@@ -1,6 +1,6 @@
 cask "godothub" do
-  version "1.6.8"
-  sha256 "a3b67ec9620ab8b27ce65e424e6ce2c15caa4a53176d0d47228301c118453ece"
+  version "1.6.9"
+  sha256 "e6f32d456bed6e1c86c3170b7bb2c966bba7b09230af8df99828da29ac09e2a0"
 
   url "https://github.com/RykoTheDev/GodotHub/releases/download/v#{version}/GodotHub-#{version}-darwin-universal.dmg"
   name "GodotHub"
